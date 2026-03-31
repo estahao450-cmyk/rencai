@@ -6,3 +6,9 @@ coverage/
 *.log
 .env*
 !.env.example
+*.zip
+*.png
+*.jpg
+*.mp4
+*.log
+.DS_Store
